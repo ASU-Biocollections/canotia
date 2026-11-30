@@ -26,6 +26,10 @@
 								<div class="mid-vol"><a href="volumes/vol22/CANOTIA_v22_Canotia_2026-11-04.pdf" target="_blank"><i>Canotia</i> Torr. ex A. Gray: History, Geography, and Etymology</a></div>
 								<div class="mid-by">by Leslie R. Landrum, Ana L. Reina-Guerrero, &amp; Thomas R. Van Devender </div>
 							</div>
+							<div class="mid-section">
+								<div class="mid-vol"><a href="volumes/vol22/CANOTIA_v22_Namaceae_2026-12-01.pdf" target="_blank"><i>Namaceae</i> - Purple Mat Family</a></div>
+								<div class="mid-by">by Glenn R. Rink</div>
+							</div>
 							<div style="height: 5px; background-color: #D0F5C0; margin: 20px 0px">&nbsp;</div>
 						</td>
 						<td width="10" bgcolor="#FFFFFF"></td>

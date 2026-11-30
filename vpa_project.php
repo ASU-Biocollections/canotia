@@ -307,7 +307,9 @@
 										<li><a target="_blank" href="vpa_volumes/VPA_JANAS_1998_Vol30_2_Christy_Molluginaceae.pdf"><i>Molluginaceae</i>
 											- JANAS 30(2): 112-114. 1998. (C.M. Christy)</a></li>
 										<li><span><i>Moraceae</i></span></li>
-										<li><a target="_blank" href="volumes/vol14/Canotia14-4_Najadaceae.pdf"><i>Najadaceae</i>- CANOTIA 14:31-35. 2018. (J.M. Ricketson)</a></li>
+										<li><a target="_blank" href="volumes/vol14/Canotia14-4_Najadaceae.pdf"><i>Najadaceae</i> - CANOTIA 14:31-35. 2018. (J.M. Ricketson)</a></li>
+										<li><a target="_blank" href="volumes/vol22/CANOTIA_v22_Namaceae_2026-12-01.pdf"><i>Namaceae</i>
+											- CANOTIA 22: 9–24. 2026. (Glenn R. Rink)</a></li>
 										<li><span><i>Nyctaginaceae</i> - (Fig. 14)</span></li>
 										<li><a target="_blank" href="vpa_volumes/VPA_JANAS_1995_Vol29_1_Ricketson_Nymphaeaceae.pdf"><i>Nymphaeaceae</i>
 											- JANAS 29(1): 26-28. 1995. (J. Ricketson)</a></li>
